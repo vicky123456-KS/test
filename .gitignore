@@ -1,0 +1,9 @@
+# 依赖包目录，可通过npm install自动还原
+node_modules/
+# 环境变量文件，存放敏感配置
+.env
+# IDE自动生成的配置目录
+.idea/
+.vscode/
+# 系统自动生成的缩略图文件
+Thumbs.db
